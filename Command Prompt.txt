@@ -1,0 +1,3 @@
+k6 run bulk-assign-tracker.js -e ENV=prd -e CONFIRM_PRD=true
+
+k6 run bulk-assign-tracker.js -e ENV=qa
